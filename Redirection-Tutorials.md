@@ -1,4 +1,4 @@
-### Rewrite rules for return of online file location
+### _Rewrite rules for return of online file location_
 
 In the ‘Redirect to’ field at http://resources.usgin.org/admin/, the root redirect URI http:/resources.usgin.org/uri-gin/ will replace the root of the online file location.  
 _online file location example:_  
@@ -26,7 +26,7 @@ final URI in spreadsheet: http:/resources.usgin.org/uri-gin/args/logs_docs/Oilan
 
 
 
-### Example redirects, multiple service versions (media type of application/xml)
+### _Example redirects, multiple service versions (media type of application/xml)_
 
 #### Maryland Heat Flow, services versioned 1.15 and 1.23
 
@@ -60,7 +60,7 @@ redirect: http://geothermal.isgs.illinois.edu/arcgis/services/aasggeothermal/INA
 
 
 
-### Example redirect for services with mulitple layers (media type of application/xml)
+### _Example redirect for services with mulitple layers (media type of application/xml)_
 
 service name: AZAqueousChemistry  
 resource type (token): aqchem  
@@ -75,7 +75,7 @@ redirect: http://oregongeology.org/ArcGIS/services/ORAqueousChemistry1_10/MapSer
 
 
 
-### General examples of redirects (media type of application/xml) 
+### _General examples of redirects (media type of application/xml)_ 
 
 http://www.oregongeology.org/ArcGIS/services/ORPhysicalSamples/MapServer/WFSServer?request=GetFeature&service=WFS&TypeName=aasg:PhysicalSample&FILTER=%3Cogc:Filter%3E%3Cogc:PropertyIsEqualTo%3E%3Cogc:PropertyName%3Eaasg:SpecimenURI%3C/ogc:PropertyName%3E%3Cogc:Literal%3Ehttp://resources.usgin.org/uri-gin/dogami/physicalsample/$1/%3C/ogc:Literal%3E%3C/ogc:PropertyIsEqualTo%3E%3C/ogc:Filter%3E
 
