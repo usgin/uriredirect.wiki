@@ -1,7 +1,6 @@
+### Example redirects, mulitple service versions (media type of application/xml)
 
-## Example redirects, mulitple service versions (media type of application/xml)
-
-### Maryland Heat Flow, services versioned 1.15 and 1.23
+#### Maryland Heat Flow, services versioned 1.15 and 1.23
 
 service name: MDHeatFlow
 name authority: mdgs
