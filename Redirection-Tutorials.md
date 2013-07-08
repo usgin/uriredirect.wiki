@@ -1,4 +1,4 @@
-### _Rewrite rules for return of online file location_
+### _Rewrite rules for return of online file_
 
 In the ‘Redirect to’ field at http://resources.usgin.org/admin/, the root redirect URI http:/resources.usgin.org/uri-gin/ will replace the root of the online file location.  
 _online file location example:_  
