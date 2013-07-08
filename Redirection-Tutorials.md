@@ -1,3 +1,31 @@
+### Rewrites for return of online file location
+
+In the ‘Redirect to’ field at http://resources.usgin.org/admin/, the root redirect URI http:/resources.usgin.org/uri-gin/ will replace the root of the online file location.  
+_online file location example:_  
+http://kgs.uky.edu/kgsweb/geothermal/ar/Logs/123.tiff  
+file (also used as unique record identifier): 123.tiff  
+for service: ARWellLogs
+
+name authority: args  
+resource type (token): logs_tiff  
+pattern: (.+)/  
+redirect: http://kgs.uky.edu/kgsweb/geothermal/ar/Logs/$1  
+final URI in spreadsheet: http:/resources.usgin.org/uri-gin/args/logs_tiff/123.tiff/
+
+where pattern (.+)/ and $1 in the ‘Redirect to’ field indicates the online file has a simple one-folder path. An example of redirecting to a file having more than one folder to redirect to is as follows:  
+_online file location example:_  
+http://kgs.uky.edu/kgsweb/geothermal/ar/Logs/OilandGas/documents/123.tiff  
+file (or unique record identifier): 123.tiff  
+for service: ARWellLogs
+
+name authority: args  
+resource type (token): logs_docs  
+pattern: (.+)/(.+)/(.+)/  
+redirect: http://kgs.uky.edu/kgsweb/geothermal/ar/Logs/$1/$2/$3  
+final URI in spreadsheet: http:/resources.usgin.org/uri-gin/args/logs_docs/OilandGas/documents/123.tiff/
+
+
+
 ### Example redirects, multiple service versions (media type of application/xml)
 
 #### Maryland Heat Flow, services versioned 1.15 and 1.23
@@ -69,28 +97,4 @@ http://geothermal.isgs.illinois.edu/arcgis/services/aasggeothermal/MEaqWellChemi
 
 
 
-### Rewrites for return of online file location
 
-In the ‘Redirect to’ field at http://resources.usgin.org/admin/, the root redirect URI http:/resources.usgin.org/uri-gin/ will replace the root of the online file location.  
-_online file location example:_  
-http://kgs.uky.edu/kgsweb/geothermal/ar/Logs/123.tiff  
-file (also used as unique record identifier): 123.tiff  
-for service: ARWellLogs
-
-name authority: args  
-resource type (token): logs_tiff  
-pattern: (.+)/  
-redirect: http://kgs.uky.edu/kgsweb/geothermal/ar/Logs/$1  
-final URI in spreadsheet: http:/resources.usgin.org/uri-gin/args/logs_tiff/123.tiff/
-
-where pattern (.+)/ and $1 in the ‘Redirect to’ field indicates the online file has a simple one-folder path. An example of redirecting to a file having more than one folder to redirect to is as follows:  
-_online file location example:_  
-http://kgs.uky.edu/kgsweb/geothermal/ar/Logs/OilandGas/documents/123.tiff  
-file (or unique record identifier): 123.tiff  
-for service: ARWellLogs
-
-name authority: args  
-resource type (token): logs_docs  
-pattern: (.+)/(.+)/(.+)/  
-redirect: http://kgs.uky.edu/kgsweb/geothermal/ar/Logs/$1/$2/$3  
-final URI in spreadsheet: http:/resources.usgin.org/uri-gin/args/logs_docs/OilandGas/documents/123.tiff/
