@@ -1,6 +1,6 @@
-# Example redirects, mulitple service versions (media type of application/xml)
+## # Example redirects, mulitple service versions (media type of application/xml)
 
-## Maryland Heat Flow, services versioned 1.15 and 1.23
+### ## Maryland Heat Flow, services versioned 1.15 and 1.23
 
 service name: MDHeatFlow
 name authority: mdgs
@@ -15,7 +15,7 @@ pattern: 1.23/(.+)/
 redirect: http://kgs.uky.edu/arcgis/services/aasggeothermal/MDHeatFlow1_23/MapServer/WFSServer?request=GetFeature&service=WFS&TypeName=aasg:HeatFlow&FILTER=%3Cogc:Filter%3E%3Cogc:PropertyIsEqualTo%3E%3Cogc:PropertyName%3Eaasg:ObservationURI%3C/ogc:PropertyName%3E%3Cogc:Literal%3Ehttp://resources.usgin.org/uri-gin/mdgs/heatflow/1.23/$1/%3C/ogc:Literal%3E%3C/ogc:PropertyIsEqualTo%3E%3C/ogc:Filter%3E
 
 
-## Indiana Chemistry services, versioned 1.9 and 1.10
+### ## Indiana Chemistry services, versioned 1.9 and 1.10
 
 service name: INaqWellChemistry
 name authority: ings
@@ -32,7 +32,7 @@ redirect: http://geothermal.isgs.illinois.edu/arcgis/services/aasggeothermal/INA
 
 
 
-# Example redirect for services with mulitple layers (media type of application/xml)
+## # Example redirect for services with mulitple layers (media type of application/xml)
 
 service name: AZAqueousChemistry
 resource type (token): aqchem
@@ -47,7 +47,7 @@ redirect: http://oregongeology.org/ArcGIS/services/ORAqueousChemistry1_10/MapSer
 
 
 
-# General examples of redirects (media type of application/xml) 
+## # General examples of redirects (media type of application/xml) 
 
 http://www.oregongeology.org/ArcGIS/services/ORPhysicalSamples/MapServer/WFSServer?request=GetFeature&service=WFS&TypeName=aasg:PhysicalSample&FILTER=%3Cogc:Filter%3E%3Cogc:PropertyIsEqualTo%3E%3Cogc:PropertyName%3Eaasg:SpecimenURI%3C/ogc:PropertyName%3E%3Cogc:Literal%3Ehttp://resources.usgin.org/uri-gin/dogami/physicalsample/$1/%3C/ogc:Literal%3E%3C/ogc:PropertyIsEqualTo%3E%3C/ogc:Filter%3E
 
@@ -69,7 +69,7 @@ http://geothermal.isgs.illinois.edu/arcgis/services/aasggeothermal/MEaqWellChemi
 
 
 
-# Rewrites for return of online file location
+## # Rewrites for return of online file location
 
 In the ‘Redirect to’ field at http://resources.usgin.org/admin/, the root redirect URI http:/resources.usgin.org/uri-gin/ will replace the root of the online file location.
 online file location example:
