@@ -2,10 +2,10 @@
 
 #### Maryland Heat Flow, services versioned 1.15 and 1.23
 
-service name: MDHeatFlow 
-name authority: mdgs
-resource type (token): heatflow
-pattern: (?!1\.23)(.+)/
+service name: MDHeatFlow   
+name authority: mdgs  
+resource type (token): heatflow  
+pattern: (?!1\.23)(.+)/  
 redirect: http://kgs.uky.edu/arcgis/services/aasggeothermal/MDHeatFlow/MapServer/WFSServer?request=GetFeature&service=WFS&TypeName=aasg:HeatFlow&FILTER=%3Cogc:Filter%3E%3Cogc:PropertyIsEqualTo%3E%3Cogc:PropertyName%3Eaasg:ObservationURI%3C/ogc:PropertyName%3E%3Cogc:Literal%3Ehttp://resources.usgin.org/uri-gin/mdgs/heatflow/$1/%3C/ogc:Literal%3E%3C/ogc:PropertyIsEqualTo%3E%3C/ogc:Filter%3E
 
 service name: MDHeatFlow1_23
