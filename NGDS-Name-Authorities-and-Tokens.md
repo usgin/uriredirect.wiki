@@ -8,17 +8,17 @@
 **azgs**  _Arizona Geological Survey_		
 **cadoggr**  _California Division of Oil, Gas & Geothermal Resources_		
 **cags**  _California Geological Survey_		
-**cangea**  _Canadian Geothermal Association_ iea-gia.org/canada/	
-**cgi**	 _Commission of the International Union of Geological Sciences_	cgi-iugs.org/	GeoSciML vocabularies  
+**cangea**  _Canadian Geothermal Association_, www.iea-gia.org/canada/	
+**cgi**	 _Commission of the International Union of Geological Sciences_, www.cgi-iugs.org/ GeoSciML vocabularies  
 **cgs**	 _Colorado Geological Survey_		
 **cogs**  _Colorado Geological Survey_		
 **ctgs**  Connecticut Geological Survey		
-**degs**  _Deleware Geological Survey_ use for (even) VA-submitted DE data  	
-**dogami**  _Oregon Department of Geology and Mineral Industries_ OR-hosted OR services  
+**degs**  _Deleware Geological Survey_	
+**dogami**  _Oregon Department of Geology and Mineral Industries_ (OR-hosted OR services)  
 **egi**	 _Energy and Geoscience Institute - The University of Utah_ BSU subcontractor, www.egi.utah.edu/   
 **fldep**  _Florida Department of Environmental Protection_		
 **flgs**  _Florida Geological Survey_		
-**gadnr**  _Georgia Department of Natural Resources_ use for (even) VA-submitted GA data  		
+**gadnr**  _Georgia Department of Natural Resources_ 		
 **hidnr**  _Hawaii Department of Natural Resources_		
 **higs**  _Hawaii Geological Survey_		
 **iags**  _Iowa Geological Survey_		
@@ -32,12 +32,12 @@
 **lags**  _Louisiana Geological Survey_		
 **lgs**	 _Louisiana Geological Survey_		
 **mags**  _Massachusetts Geological Survey_		
-**mdgs**  _Maryland Geological Survey_ use for (even) VA-submitted MD data  
+**mdgs**  _Maryland Geological Survey_  
 **megs**  _Maine Geological Survey_  		
 **mgs**	 _Maine Geological Survey_  		
 **migs**  _Michigan Geological Survey_		
 **mngs**  _Minnesota Geological Survey_		
-**modnr**  Missouri Department of Natural Resources		
+**modnr**  _Missouri Department of Natural Resources_		
 **msdeq**  _Mississippi Department of Environmental Quality_		
 **mtbmg**  _Montana Bureau of Mines and Geology_		
 **mtgs**  _Montana Geological Survey_		
@@ -50,7 +50,7 @@
 **nygs**  _New York Geological Survey_		
 **ogs**	 _Oregon Geological Survey_ (AZ-hosted OR services)  
 **ohdnr**  _Ohio Department of Natural Resources_		
-**oit**	 _Oregon Institue of Technology, Geo-Heat Center_ BSU subcontractor, geoheat.oit.edu/  	
+**oit**	 _Oregon Institue of Technology, Geo-Heat Center_ BSU subcontractor, www.geoheat.oit.edu/  	
 **okgs**  _Oklahoma Geological Survey_		
 **pdnr**  _Pennsylvania Department of Conservation and Natural Resources_		
 **rigs**  _Rhode Island Geological Survey_		
