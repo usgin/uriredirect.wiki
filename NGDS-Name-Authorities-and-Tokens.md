@@ -72,31 +72,32 @@
 **wygs**  _Wyoming Geological Survey_		
 
 ###Tokens
-Service Type	Token  
-ActiveFaults	fault  
-AqueousChemistry	aqchem  
-BoreholeLithIntercepts	bhintercept  
-BoreholeLithIntervals	bhinterval  
-BoreholeTemperatures	bhtemp  
-ContourLines	contour  
-DirectUseSites	directuse  
-FluidFluxInjectionDisposal	fluidflux  
-GeologicReservoirs	reservoir  
-GeothermalAreas	geothermalarea  
-GravityStations	gravity  
-HeatFlow	heatflow  
-HeatPumpFacilities 	heatpump  
-HydraulicProperties	hydraulic  
-PhysicalSamples	physicalsample  
-PowerPlants / PowerPlantFacilities	powerplant  
-PowerPlantProduction	plantproduction  
-RadiogenicHeatProduction	radiogenic  
-RockChemistry	rockchemistry  
-SeismicHypocenters	hypocenter  
-ThermalConductivity	conductivity  
-ThermalSprings	thermalspring  
-VolcanicVents	volcanicvent  
-WellFluidProduction	wellfluid  
-WellHeaders	well  
-WellLogs	welllog  
-WellTests	welltest  
+**Token**  _Service Type_  
+**fault**  _ActiveFaults_  
+**aqchem**  _AqueousChemistry_  
+**bhintercept**  _BoreholeLithIntercepts_  
+**bhinterval**  _BoreholeLithIntervals_  
+**bhtemp**  _BoreholeTemperatures_  
+**contour**  _ContourLines_  
+**directuse**  _DirectUseSites_  
+**fluidflux**  _FluidFluxInjectionDisposal_  
+**reservoir**  _GeologicReservoirs_  
+**geothermalarea**  _GeothermalAreas_  
+**gravity**  _GravityStations_  
+**heatflow**  _HeatFlow_  
+**heatpump**  _HeatPumpFacilities_  
+**hydraulic**  _HydraulicProperties_  
+**physicalsample**  _PhysicalSamples_  
+**powerplant**  _PowerPlants / PowerPlantFacilities_  
+**plantproduction**  _PowerPlantProduction_  
+**radiogenic**  _RadiogenicHeatProduction_  
+**rockchemistry**  _RockChemistry_  
+**hypocenter**  _SeismicHypocenters_  
+**conductivity**  _ThermalConductivity_  
+**thermalspring**  _ThermalSprings_  
+**volcanicvent**  _VolcanicVents_  
+**wellfluid**  _WellFluidProduction_  
+**well**  _WellHeaders_  
+**welllog**  _WellLogs_  
+**welltest**  _WellTests_  
+
