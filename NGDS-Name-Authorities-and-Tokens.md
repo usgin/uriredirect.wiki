@@ -18,7 +18,7 @@
 **egi**	 _Energy and Geoscience Institute - The University of Utah_ BSU subcontractor, www.egi.utah.edu/   
 **fldep**  _Florida Department of Environmental Protection_		
 **flgs**  _Florida Geological Survey_		
-**gadnr**  _Georgia Department of Natural Resources_ 
+**gadnr**  _Georgia Department of Natural Resources_               
 **gpfaab** _Geothermal Play Fairway Analysis Appalachian Basin Team(Cornell, SMU, and West Virginia University)_		
 **hidnr**  _Hawaii Department of Natural Resources_		
 **higs**  _Hawaii Geological Survey_		
